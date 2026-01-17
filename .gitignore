@@ -1,3 +1,7 @@
-.venv
-__pycache__
+miniconda.exe
+*.exe
+.env
+.venv/
+__pycache__/
 dataset
+XD design files
